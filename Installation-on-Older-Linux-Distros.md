@@ -1,4 +1,4 @@
-#### Installation on Linux (Ubuntu/Debian) Systems
+#### Installation on Older Linux Distros
 
 <hr>
 
