@@ -3,6 +3,7 @@ For advanced users we suggest some Quality of life tools here (Keep in mind this
 This section describes how to install and configure Fish shell, a powerful terminal shell that offers enhanced quality-of-life features like syntax highlighting, autocompletion, and more. **This is not a required extension**, but it can significantly improve your terminal experience.
     
 <hr>
+
 ## Fish Shell
 
 **What is Fish Shell?**
