@@ -18,14 +18,14 @@ This section describes how to install and configure Fish shell, a powerful termi
 <hr>
 
 
-**Installation**
+### **Installation**
 
 Here are the installation instructions for various operating systems:
     
 <hr>
 
 
-### macOS
+#### macOS Installation
 
 Fish can be installed on macOS using several methods:
 
@@ -46,12 +46,12 @@ Fish can be installed on macOS using several methods:
 <hr>
 
 
-### Linux
+#### Linux Installation
     
 <hr>
 
 
-#### Debian/Ubuntu
+#### Debian/Ubuntu Installation
 
 Packages for Ubuntu are available from the [fish PPA](https://launchpad.net/~fish-shell/+archive/ubuntu/release-3), and can be installed using the following commands:
 
@@ -65,19 +65,19 @@ Packages for Ubuntu are available from the [fish PPA](https://launchpad.net/~fis
 <hr>
 
 
-#### Fedora/openSUSE/Red Hat/CentOS
+#### Fedora/openSUSE/Red Hat/CentOS Installation
 Packages for Debian, Fedora, openSUSE, and Red Hat Enterprise Linux/CentOS are available from the [openSUSE Build Service](https://software.opensuse.org/download.html?project=shells%3Afish&package=fish).
     
 <hr>
 
 
-#### Other Linux distributions
+#### Other Linux distributions Installation
 Instructions for other distributions may be found at [fishshell.com](https://fishshell.com/).
     
 <hr>
 
 
-### Windows
+#### Windows Installation
     
 <hr>
 
