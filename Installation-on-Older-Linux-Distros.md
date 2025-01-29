@@ -1,6 +1,4 @@
-#### Installation on Older Linux Distros
 
-<hr>
 
 This section provides instructions on how to install the necessary tools for PyQt6 on Linux systems that are older..
 
