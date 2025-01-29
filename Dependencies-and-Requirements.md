@@ -17,3 +17,15 @@ To run the program, you will need the following software:
 *   [Windows](https://gitforwindows.org/)
 *   [MacOS first option](https://git-scm.com/downloads/mac), [or second option](https://brew.sh/)
 *   [Linux](https://git-scm.com/downloads/linux)
+
+#### Kernel Requirements for Linux/Debian/Ubuntu.
+
+**Supported Ubuntu Versions**
+
+The PyQt6 environment tools are typically included by default in these Ubuntu versions and newer:
+
+*   Ubuntu 20.04 LTS (Focal Fossa)
+*   Ubuntu 22.04 LTS (Jammy Jellyfish)
+*   Ubuntu 23.04 (Lunar Lobster), and other non-LTS releases
+
+If your distro is different than above, it may already include PYQT6, if it doesn't - feel free to follow the instructions in the advanced installation details for PYQT6 in this wiki.
