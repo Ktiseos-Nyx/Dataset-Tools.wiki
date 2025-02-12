@@ -93,7 +93,7 @@ We are open to the use of LLMs (like ChatGPT, GitHub Copilot, etc.) as tools to 
 
 You don't need to be an expert to contribute! We encourage everyone to learn and grow along the way.  Don't be afraid to ask questions, make mistakes, and learn from others. We're all here to help each other.
 
-*   **Ask Questions:**  If you're unsure about anything, ask for help on the [issue tracker](link-to-issues) or [Discord](link-to-discord).
+*   **Ask Questions:**  If you're unsure about anything, ask for help on the [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) or [Discord](https://discord.gg/HhBSvM9gBY).
 *   **Embrace Mistakes:**  Mistakes are a natural part of the learning process.  Don't be discouraged by them!
 *   **Be Patient:**  Learning takes time.  Be patient with yourself and others.
 
