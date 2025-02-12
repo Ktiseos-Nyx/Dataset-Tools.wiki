@@ -1,14 +1,14 @@
 # How to Contribute to Dataset-Tools
 
-Welcome! We're thrilled you're interested in contributing to [Project Name]. We believe that diverse perspectives and skill levels make our community stronger.  Whether you're a seasoned coder, a designer, a writer, a tester, or just someone with a passion for [Project Area/Topic], there's a place for you here.
+Welcome! We're thrilled you're interested in contributing to Dataset-Tools. We believe that diverse perspectives and skill levels make our community stronger.  Whether you're a seasoned coder, a designer, a writer, a tester, or just someone with a passion for [Project Area/Topic], there's a place for you here.
 
 ## Ways to Contribute
 
 There are many ways to contribute, even if you don't know how to code! Here are some examples:
 
 *   **Code Contributions:**
-    *   Fixing bugs (check our [issue tracker](link-to-issues) for "good first issue" labels).
-    *   Implementing new features (discuss your ideas on the [issue tracker](link-to-issues) or [Discord](link-to-discord) first).
+    *   Fixing bugs (check our [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) for "good first issue" labels).
+    *   Implementing new features (discuss your ideas on the [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) or [Discord](https://discord.gg/HhBSvM9gBY) first).
     *   Improving code quality (refactoring, adding comments, writing tests).
 *   **Documentation:**
     *   Improving existing documentation (clarity, accuracy, completeness).
@@ -23,7 +23,7 @@ There are many ways to contribute, even if you don't know how to code! Here are 
     *   Testing new features and providing feedback.
     *   Writing automated tests (unit tests, integration tests, etc.).
 *   **Community Engagement:**
-    *   Answering questions on the [issue tracker](link-to-issues) or [Discord](link-to-discord).
+    *   Answering questions on the [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) or [Discord](https://discord.gg/HhBSvM9gBY).
     *   Helping other contributors.
     *   Promoting the project on social media.
     *   Organizing community events (online or offline).
