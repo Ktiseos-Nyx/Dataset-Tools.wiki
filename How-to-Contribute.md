@@ -34,7 +34,7 @@ There are many ways to contribute, even if you don't know how to code! Here are 
 
 ## Contribution Process
 
-1.  **Find an Issue or Idea:**  Browse our [issue tracker](link-to-issues) for existing issues, or propose your own idea by creating a new issue.  For larger changes, it's best to discuss your plans on the issue tracker or on our [Discord server](link-to-discord) *before* starting work. This helps ensure that your contribution aligns with the project's goals and avoids duplicated effort.
+1.  **Find an Issue or Idea:**  Browse our [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues)   for existing issues, or propose your own idea by creating a new issue.  For larger changes, it's best to discuss your plans on the issue tracker or on our [Discord](https://discord.gg/HhBSvM9gBY) *before* starting work. This helps ensure that your contribution aligns with the project's goals and avoids duplicated effort.
 2.  **Fork the Repository:**  Click the "Fork" button on the top right of the repository page to create your own copy of the project.
 3.  **Clone Your Fork:**  Clone your forked repository to your local machine:
     ```bash
