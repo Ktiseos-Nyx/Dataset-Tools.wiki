@@ -1,11 +1,20 @@
+
+<div align="center">
+
+ <h1>Dataset Tools: An AI Metadata Viewer</h1>
+     
+[![Dependency review](https://github.com/Ktiseos-Nyx/Dataset-Tools/actions/workflows/dependency-review.yml/badge.svg)](https://github.com/Ktiseos-Nyx/Dataset-Tools/actions/workflows/dependency-review.yml) [![CodeQL](https://github.com/Ktiseos-Nyx/Dataset-Tools/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/Ktiseos-Nyx/Dataset-Tools/actions/workflows/github-code-scanning/codeql) ![Build Status](https://img.shields.io/badge/build-passing-brightgreen) 
+
+<hr>
+
+[English Readme](https://github.com/Ktiseos-Nyx/Dataset-Tools/blob/main/README.md) [Wiki](https://github.com/Ktiseos-Nyx/Dataset-Tools/wiki) [Discussions](https://github.com/Ktiseos-Nyx/Dataset-Tools/discussions) [Notices](https://github.com/Ktiseos-Nyx/Dataset-Tools/blob/main/NOTICE.md) [License](https://github.com/Ktiseos-Nyx/Dataset-Tools/blob/main/LICENSE) 
+
+</div>
 Welcome to the Dataset-Tools wiki! This is where we're hoping to explain more advanced features and roadmaps!
 Things are still a little in development so let's get going!
 
 <hr>
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/Ktiseos-Nyx/Dataset-Tools/actions/workflows/pytest.yml) [![PyTest](https://github.com/Ktiseos-Nyx/Dataset-Tools/actions/workflows/pytest.yml/badge.svg)](https://github.com/Ktiseos-Nyx/Dataset-Tools/actions/workflows/pytest.yml) [![GitHub](https://img.shields.io/badge/GitHub-View%20on%20GitHub-181717?logo=github&style=for-the-badge)](https://github.com/Ktiseos-Nyx) [![Discord](https://img.shields.io/discord/1024442483750490222?logo=discord&style=for-the-badge&color=5865F2)](https://discord.gg/5t2kYxt7An) [![Twitch](https://img.shields.io/badge/Twitch-Follow%20on%20Twitch-9146FF?logo=twitch&style=for-the-badge)](https://twitch.tv/duskfallcrew)
-
-<hr>
 
 ## Example Images
 
@@ -44,33 +53,4 @@ This is a desktop application designed to help users browse and manage their ima
 *   **Text Viewing:** Display the content of text files.
 *   **Clear Layout:** A simple and intuitive layout, with list view on the left, and preview on the right.
 
-<hr>
 
-## How to Use
-
-*(Consider linking to a separate wiki page for detailed instructions, or include a summarized version here)*
-
-You can find detailed instructions on the GitHub README under the "How to Use Dataset-Tools" section, covering Requirements, Launching the Application, and User Interface Overview.
-
-<hr>
-
-## Future Developments
-
-*   Filtering/Sorting: Options to filter and sort files.
-*   Thumbnail Generation: Implement thumbnails for faster browsing.
-*   Themes: Introduce customizable themes for appearance.
-*   Better User Experience: Test on different operating systems and screen resolutions to optimize user experience.
-*   Video Tutorials: Create video tutorials to show users how to use the program.
-*   Text Tutorials: Create detailed tutorials in text and image to show the user how to use the program.
-
-<hr>
-
-## License
-
-This project is licensed under the GNU General Public License v3.0 (GPL-3.0) due to its use of PyQt6. Please see the [LICENSE file](https://github.com/Ktiseos-Nyx/Dataset-Tools/blob/main/LICENSE) (or `GPL-3.0-1-ov-file` tab on the repo) for more details. Non-software assets (documentation, images in `docs/`) may remain under a different license if specified (e.g., Creative Commons).
-
-<hr>
-
-**Help the Creators**
-
-Sponsor us on [Ko-Fi](https://ko-fi.com/duskfall)!
