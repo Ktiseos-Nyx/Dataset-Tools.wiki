@@ -50,7 +50,11 @@ After successfully installing the Qt6 system packages, go back to your activated
 
 ```bash
 pip install .```
-(or `uv pip install .`)
+
+or 
+
+```bash
+uv pip install .```
 
 This should now hopefully find the required Qt6 components and install PyQt6 successfully.
 
