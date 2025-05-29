@@ -1,5 +1,3 @@
-# Troubleshooting Guide & FAQ
-
 Welcome to the Dataset-Tools Troubleshooting Guide and Frequently Asked Questions. If you're encountering an issue or have a question, please check here first!
 
 ---
