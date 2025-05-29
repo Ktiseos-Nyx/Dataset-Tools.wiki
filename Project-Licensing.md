@@ -1,4 +1,3 @@
-# Project Licensing
 
 Dataset-Tools is an open-source project, and its licensing is structured to respect its dependencies and ensure clarity for users and contributors.
 
