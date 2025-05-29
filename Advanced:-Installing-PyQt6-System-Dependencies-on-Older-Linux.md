@@ -58,7 +58,7 @@ uv pip install .```
 
 This should now hopefully find the required Qt6 components and install PyQt6 successfully.
 
----
+
 
 ### 4. Troubleshooting `qmake` Issues (If `pip` Still Fails)
 
