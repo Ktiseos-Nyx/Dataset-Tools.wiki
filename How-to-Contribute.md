@@ -1,100 +1,115 @@
 # How to Contribute to Dataset-Tools
 
-Welcome! We're thrilled you're interested in contributing to Dataset-Tools. We believe that diverse perspectives and skill levels make our community stronger.  Whether you're a seasoned coder, a designer, a writer, a tester, or just someone with a passion for [Project Area/Topic], there's a place for you here.
+Welcome! We're thrilled you're interested in contributing to Dataset-Tools. We believe that diverse perspectives and skill levels make our community stronger. Whether you're a seasoned coder, a UI/UX designer, a meticulous writer, a thorough tester, or just someone passionate about improving AI dataset management and metadata viewing, there's a place for you here.
 
 ## Ways to Contribute
 
-There are many ways to contribute, even if you don't know how to code! Here are some examples:
+There are many ways to contribute, even if you don't code! Here are some ideas:
 
 *   **Code Contributions:**
-    *   Fixing bugs (check our [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) for "good first issue" labels).
-    *   Implementing new features (discuss your ideas on the [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) or [Discord](https://discord.gg/HhBSvM9gBY) first).
-    *   Improving code quality (refactoring, adding comments, writing tests).
+    *   Tackling bugs (look for "good first issue" or "bug" labels on our [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues)).
+    *   Implementing new features or enhancements (please discuss your ideas on the [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) or our [Discord server](https://discord.gg/5t2kYxt7An) first to align with project goals).
+    *   Improving code quality (e.g., refactoring, adding type hints, optimizing performance, writing unit tests).
 *   **Documentation:**
-    *   Improving existing documentation (clarity, accuracy, completeness).
-    *   Writing new tutorials or guides.
-    *   Translating documentation into other languages.
-*   **Design:**
-    *   Creating UI/UX mockups.
+    *   Enhancing existing documentation (improving clarity, correcting inaccuracies, adding more examples, updating screenshots).
+    *   Writing new tutorials, guides, or how-to articles for the wiki.
+    *   Helping translate documentation into other languages (if this becomes a project goal).
+*   **Design (UI/UX):**
+    *   Proposing UI/UX improvements or creating mockups for new features.
     *   Designing icons or other visual assets.
-    *   Improving the overall look and feel of the project.
-*   **Testing:**
-    *   Reporting bugs (be as detailed as possible!).
-    *   Testing new features and providing feedback.
-    *   Writing automated tests (unit tests, integration tests, etc.).
-*   **Community Engagement:**
-    *   Answering questions on the [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) or [Discord](https://discord.gg/HhBSvM9gBY).
-    *   Helping other contributors.
-    *   Promoting the project on social media.
-    *   Organizing community events (online or offline).
+    *   Providing feedback on the overall look, feel, and usability of the application.
+*   **Testing & Quality Assurance:**
+    *   Reporting bugs with detailed steps to reproduce, environment information, and expected vs. actual results.
+    *   Testing new features from development branches and providing constructive feedback.
+    *   Helping write or improve automated tests (e.g., PyTest unit tests, integration tests).
+*   **Community Engagement & Support:**
+    *   Answering questions and helping others on the [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) or our [Discord server](https://discord.gg/5t2kYxt7An).
+    *   Sharing how you use Dataset-Tools and contributing to use-case discussions.
+    *   Promoting the project on relevant platforms or communities.
 *   **Ideas and Feedback:**
-    *   Suggesting new features.
-    *   Providing feedback on existing features.
-    *   Participating in discussions about the project's direction.
+    *   Suggesting new features or improvements by creating a "feature request" issue.
+    *   Providing thoughtful feedback on existing features or proposed changes.
+    *   Participating in discussions about the project's roadmap and direction.
 
-## Contribution Process
+## Contribution Workflow
 
-1.  **Find an Issue or Idea:**  Browse our [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues)   for existing issues, or propose your own idea by creating a new issue.  For larger changes, it's best to discuss your plans on the issue tracker or on our [Discord](https://discord.gg/HhBSvM9gBY) *before* starting work. This helps ensure that your contribution aligns with the project's goals and avoids duplicated effort.
-2.  **Fork the Repository:**  Click the "Fork" button on the top right of the repository page to create your own copy of the project.
-3.  **Clone Your Fork:**  Clone your forked repository to your local machine:
-    ```bash
-    git clone https://github.com/YOUR_USERNAME/[Project Name].git
-    ```
-4.  **Create a Branch:**  Create a new branch for your changes:
-    ```bash
-    git checkout -b my-feature-branch
-    ```
-    (Use a descriptive branch name, e.g., `fix-login-bug`, `add-documentation-for-api`, etc.)
-5.  **Make Your Changes:**  Make your code changes, documentation updates, or other contributions.
-6.  **Commit Your Changes:**  Commit your changes with clear and descriptive commit messages:
-    ```bash
-    git commit -m "Fix: Resolve issue with login form validation"
-    ```
-    (See [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for a good commit message style guide.)
-7.  **Push Your Changes:**  Push your branch to your forked repository:
-    ```bash
-    git push origin my-feature-branch
-    ```
-8.  **Create a Pull Request:**  Go to your forked repository on GitHub and click the "New pull request" button.  Select your branch and write a clear description of your changes.  Link to any relevant issues.
-9.  **Review and Iterate:**  Maintainers and other contributors will review your pull request.  Be prepared to address feedback and make further changes if needed.
-10. **Merge:** Once your pull request is approved, a maintainer will merge it into the main branch. Congratulations!
+Here's how you can get started with code contributions:
+
+1.  **Set Up Your Development Environment:**
+    *   Ensure you have Python, Git, and can set up a virtual environment as described in our [Requirements](#requirements) and [Installation and Usage](#installation-and-usage) sections.
+2.  **Find an Issue or Propose an Idea:**
+    *   Browse our [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues). Look for issues tagged "good first issue" if you're new, or pick any unassigned issue that interests you.
+    *   If you have a new idea or want to work on a larger feature, please create a new issue or discuss it on our [Discord server](https://discord.gg/5t2kYxt7An) *before* starting significant work. This helps ensure alignment and avoids duplicated effort.
+3.  **Fork the Repository:**
+    *   Go to the [Dataset-Tools GitHub page](https://github.com/Ktiseos-Nyx/Dataset-Tools) and click the "Fork" button to create your own copy of the project under your GitHub account.
+4.  **Clone Your Fork:**
+    *   Clone your forked repository to your local machine:
+        ```bash
+        git clone https://github.com/YOUR_USERNAME/Dataset-Tools.git
+        cd Dataset-Tools
+        ```
+        (Replace `YOUR_USERNAME` with your actual GitHub username.)
+5.  **Create a Feature Branch:**
+    *   Create a new branch from the `main` branch for your changes. Use a descriptive branch name (e.g., `fix/login-bug`, `feat/add-filter-by-tag`, `docs/update-readme`):
+        ```bash
+        git checkout main
+        git pull origin main  # Ensure your main branch is up-to-date
+        git checkout -b name-of-your-branch
+        ```
+6.  **Make Your Changes:**
+    *   Implement your code changes, documentation updates, or other contributions.
+    *   Remember to follow any coding style guidelines (e.g., run a linter/formatter if configured for the project).
+7.  **Commit Your Changes:**
+    *   Commit your changes with clear and descriptive commit messages. We recommend following the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification.
+        ```bash
+        git add .
+        git commit -m "feat: Add ability to filter images by metadata tag" 
+        # Example: git commit -m "fix: Correct image preview aspect ratio"
+        # Example: git commit -m "docs: Clarify installation steps for Linux"
+        ```
+8.  **Push Your Changes:**
+    *   Push your branch and its commits to your forked repository on GitHub:
+        ```bash
+        git push origin name-of-your-branch
+        ```
+9.  **Create a Pull Request (PR):**
+    *   Go to your forked repository on GitHub. You should see a prompt to create a Pull Request from your recently pushed branch.
+    *   Click "New pull request" or "Compare & pull request."
+    *   Ensure the base repository is `Ktiseos-Nyx/Dataset-Tools` and the base branch is `main`.
+    *   Write a clear title and description for your PR. Explain *what* your changes do and *why* you made them. Link to any relevant issues (e.g., "Closes #123").
+10. **Review and Iterate:**
+    *   Project maintainers and other contributors will review your pull request.
+    *   Be responsive to feedback and be prepared to make further changes or answer questions. This is a collaborative process!
+11. **Merge:**
+    *   Once your pull request is approved and passes any automated checks, a maintainer will merge it into the main branch. Congratulations, and thank you for your contribution!
 
 ## Code of Conduct
 
-We are dedicated to providing a harassment-free experience for everyone, regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age, religion, or nationality.  We do not tolerate harassment of participants in any form.
+We are dedicated to providing a welcoming and harassment-free experience for everyone. All contributors and participants are expected to abide by our [Code of Conduct](https://github.com/Ktiseos-Nyx/Dataset-Tools/blob/main/CODE_OF_CONDUCT.md). Please read it thoroughly.
 
-**In GitHub:**
-
-*   Be respectful and constructive in your comments and discussions.
+**Key Principles:**
+*   Be respectful, constructive, and considerate in all interactions.
 *   Use inclusive language.
-*   Focus on the code and ideas, not the person.
-*   Follow the project's coding style and conventions.
-
-**Outside GitHub (e.g., Discord, other communication channels):**
-
-*   The same principles of respect and inclusivity apply.
-*   Avoid personal attacks or inflammatory language.
-*   Be mindful of different time zones and communication styles.
+*   Focus on ideas and code, not personal attributes.
 *   Report any violations of the Code of Conduct to the project maintainers.
 
-[Code of Conduct](https://github.com/Ktiseos-Nyx/Dataset-Tools/blob/main/CODE_OF_CONDUCT.md)
+## Using LLMs (Large Language Models) for Development
 
-## Using LLMs (Large Language Models)
+We are open to the use of Large Language Models (LLMs) like ChatGPT, GitHub Copilot, etc., as tools to assist with development. However, it's crucial to use them responsibly and ethically:
 
-We are open to the use of LLMs (like ChatGPT, GitHub Copilot, etc.) as tools to assist with development.  However, it's crucial to use them responsibly:
+*   **Understand the Output:** Never blindly copy and paste code generated by an LLM. You *must* understand what the code does, how it works, and its implications.
+*   **Verify and Test Thoroughly:** You are responsible for all code you submit. Rigorously review, test, and debug any LLM-generated code before committing it.
+*   **Use as a Learning Aid, Not a Crutch:** LLMs can be great for learning, brainstorming, or overcoming a specific block. However, the goal is to enhance your understanding and skills, not to replace them.
+*   **Attribute Appropriately:** If a significant or novel portion of your contribution was directly generated by an LLM, it's good practice to acknowledge this in a comment within the code or in your pull request description. Transparency is key.
+*   **No Sensitive Data:** Do not input any proprietary, sensitive, or private code/data from this project (or any other) into public LLMs.
+*   **Originality and Licensing:** Ensure that any code assisted by LLMs still adheres to the project's license (GPL-3.0) and doesn't introduce incompatible code snippets or licensing issues.
 
-*   **Understand the Code:** Don't blindly copy and paste code generated by an LLM.  Make sure you understand what the code does and how it works.
-*   **Review and Test:** Thoroughly review and test any code generated by an LLM *before* submitting it.
-*   **Learn and Grow:** Use LLMs as a learning tool, not a crutch.  Ask questions, research the concepts, and strive to understand the underlying principles. The point is not just to *get* code, but to *learn* to code.
-*  **Attribute, If Needed**: In some cases, the LLM use might require attribution. If you're using a significant amount of code generated by an LLM, err on the side of caution and acknowledge it in a comment.
-*   **Don't Rely Solely on LLMs:** LLMs are powerful tools, but they are not a replacement for human understanding and critical thinking.
+## Learning and Growing Together
 
-## Learning and Growing
+You don't need to be an expert to contribute! Dataset-Tools is a project where everyone is encouraged to learn and grow.
 
-You don't need to be an expert to contribute! We encourage everyone to learn and grow along the way.  Don't be afraid to ask questions, make mistakes, and learn from others. We're all here to help each other.
+*   **Ask Questions:** If you're unsure about something, don't hesitate to ask for clarification on the [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) or our [Discord server](https://discord.gg/5t2kYxt7An).
+*   **Mistakes are Learning Opportunities:** Everyone makes mistakes. The important thing is to learn from them.
+*   **Be Patient:** Learning and contributing take time. Be patient with yourself and with others in the community.
 
-*   **Ask Questions:**  If you're unsure about anything, ask for help on the [issue tracker](https://github.com/Ktiseos-Nyx/Dataset-Tools/issues) or [Discord](https://discord.gg/HhBSvM9gBY).
-*   **Embrace Mistakes:**  Mistakes are a natural part of the learning process.  Don't be discouraged by them!
-*   **Be Patient:**  Learning takes time.  Be patient with yourself and others.
-
-We look forward to your contributions!
+We deeply appreciate all contributions and look forward to collaborating with you!
