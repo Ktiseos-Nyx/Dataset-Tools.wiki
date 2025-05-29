@@ -81,7 +81,9 @@ B. **Making qmake Accessible (If Found but pip Fails):**
 
 If which finds qmake but pip still can't, the directory containing qmake might not be in the PATH environment variable that pip's build process is using.
 
->[!Note] Note the directory from the which command (e.g., if which qt6-qmake gives /usr/lib/qt6/bin/qt6-qmake, the directory is >/usr/lib/qt6/bin).
+> [!NOTE]  
+>Note the directory from the which command (e.g., if which qt6-qmake gives /usr/lib/qt6/bin/qt6-qmake, the directory is 
+>/usr/lib/qt6/bin).
 
 You can temporarily add this directory to your PATH for the current terminal session:
 
@@ -101,5 +103,7 @@ export PATH="/usr/lib/qt6/bin:$PATH"
 
 * A simpler step that sometimes helps is to close and reopen your terminal after installing system packages, as this can refresh the environment, including PATH.
 
-Note: Please copy and paste commands carefully, one at a time. If problems persist after following these steps, please [open an issue](https://www.google.com/url?sa=E&q=https%3A%2F%2Fgithub.com%2FKtiseos-Nyx%2FDataset-Tools%2Fissues) on our GitHub repository, providing details about your Linux distribution, the steps you tried, and any error messages.
+> [!NOTE]  
+> Please copy and paste commands carefully, one at a time. If problems persist after following these steps, please [open an issue](https://www.google.com/url?sa=E&q=https%3A%2F%2Fgithub.com%2FKtiseos-Nyx%2FDataset-Tools%2Fissues) 
+> on our GitHub repository, providing details about your Linux distribution, the steps you tried, and any error messages.
 
