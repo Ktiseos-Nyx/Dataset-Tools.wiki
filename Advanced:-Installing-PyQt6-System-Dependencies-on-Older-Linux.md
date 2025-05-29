@@ -49,12 +49,14 @@ sudo apt install qt6-default
 After successfully installing the Qt6 system packages, go back to your activated virtual environment and try installing the Python dependencies for Dataset-Tools again:
 
 ```bash
-pip install .```
+pip install .
+```
 
 or 
 
 ```bash
-uv pip install .```
+uv pip install .
+```
 
 This should now hopefully find the required Qt6 components and install PyQt6 successfully.
 
