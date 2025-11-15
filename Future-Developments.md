@@ -1,63 +1,62 @@
 ## Future Developments
 
-Dataset-Tools is actively evolving! Here's a look at what we're working on and what we envision for the future:
+Dataset-Tools is in a state of continuous and active development. The roadmap is guided by the goal of creating the most powerful and user-friendly tool for AI dataset management. Here’s what's planned for the near and long-term future:
 
 ---
 
-### Core Functionality & User Interface Enhancements
+### Core Functionality & User Interface
 
-*   **Advanced Filtering & Sorting:**
-    *   **Current Status:** Basic sorting capabilities are implemented.
-    *   **Next Steps:** We plan to introduce robust filtering options (e.g., by metadata tags like model hash or trigger words, file type, image dimensions, date ranges, presence of specific keywords in prompts).
-    *   **Long-Term Vision:** Implement multi-level sorting, custom sort orders defined by the user, and the ability to save complex filter/sort presets.
+*   **Full Metadata Editing & Writing:**
+    *   **Priority:** This is the highest priority feature.
+    *   **Goal:** Move beyond read-only capabilities to allow full creation, editing, and saving of metadata for all supported formats.
+    *   **Features:** This will include a tag editor/autocompleter, an intuitive UI for modifying any metadata field, and the ability to save changes directly to image files or associated text files.
 
-*   **Optimized Thumbnail Generation & Caching:**
-    *   **Goal:** Implement fast and efficient on-demand thumbnail generation for all supported image types to significantly improve browsing speed, especially with large datasets.
-    *   **Details:** This will include a smart caching system to avoid regenerating thumbnails unnecessarily. We'll also explore options for users to customize thumbnail size and quality, and potentially extract preview images embedded in `safetensors` or other file types where available.
+*   **Plugin Architecture:**
+    *   **Vision:** To create a flexible and extensible application by developing a robust plugin system.
+    *   **Capabilities:** Plugins will allow the community to extend the tool's functionality in various ways, such as adding support for new metadata formats, integrating with external tools and APIs, or creating custom batch processing operations.
 
-*   **Expanded Theme Engine & Customization:**
-    *   **Current Status:** Initial theme support is in place, allowing for some visual customization.
-    *   **Next Steps:** Introduce more predefined themes (e.g., various light and dark modes) and improve the ease of switching between them.
-    *   **Long-Term Vision:** Allow users to create, save, import, and export their own themes. This could involve granular control over UI element colors, fonts, and potentially even icon packs. We'll also look into automatic theme switching based on system preferences.
+*   **Standalone Executables:**
+    *   **Goal:** To simplify installation and usage for non-technical users.
+    *   **Method:** Provide standalone, pre-compiled executables for major operating systems (Windows, macOS, Linux), removing the need for users to install Python or manage dependencies manually.
 
-*   **Enhanced User Experience (UX) & Accessibility:**
-    *   **Current Focus:** Actively testing and optimizing the application across different operating systems (Windows, macOS, Linux) and a wider range of screen resolutions and display scaling settings to ensure a consistent and comfortable experience.
-    *   **Performance:** Continuously profile and optimize performance for handling very large datasets (tens of thousands of files or more) smoothly.
-    *   **Accessibility (A11y):** Improve keyboard navigation throughout the application, ensure better compatibility with screen readers, and provide high-contrast theme options.
-    *   **Internationalization (i18n) & Localization (l10n):** Plan for future support for multiple languages in the UI.
-    *   **Layout Customization:** Explore options for users to resize, dock, or hide different UI panels to better suit their workflow.
+*   **Advanced Search & Filtering:**
+    *   **Vision:** Implement a powerful, dedicated search function that goes beyond basic filtering.
+    *   **Features:** Allow searching of specific metadata fields (e.g., `cfg_scale > 7`), use of boolean operators, regular expressions, and searching within extracted prompts or text file content.
 
 ---
 
 ### Advanced Features & Integrations
 
-*   **Powerful Search Capabilities:**
-    *   **Goal:** Move beyond basic filtering to a dedicated, advanced search function.
-    *   **Details:** This could include searching specific metadata fields (e.g., `cfg_scale > 7`, `sampler_name = 'DPM++'`), using boolean operators, regular expressions, and searching within text file contents or extracted prompts.
-
 *   **Batch Processing Operations:**
-    *   **Goal:** Introduce tools for performing actions on multiple selected files simultaneously.
-    *   **Examples:** Batch renaming files based on metadata patterns, batch editing of common metadata tags (e.g., adding/removing tags, adjusting ratings), batch exporting metadata to CSV or JSON, or batch moving/copying files based on criteria.
+    *   **Goal:** Enable users to perform actions on multiple selected files at once to streamline workflows.
+    *   **Examples:**
+        *   Batch renaming files based on metadata patterns (e.g., from prompts or parameters).
+        *   Batch editing of common metadata tags.
+        *   Batch export of metadata to formats like CSV or JSON.
+        *   Batch moving or copying files that meet specific criteria.
 
-*   **Plugin Architecture:**
-    *   **Long-Term Vision:** Develop a plugin system that would allow the community to extend Dataset-Tools' functionality. This could enable users to add support for new file types, custom metadata readers/writers, or integrate with other tools and services.
+*   **Saved Sessions, Bookmarks, and Workspaces:**
+    *   **Goal:** Improve user workflow and project management.
+    *   **Features:** Allow users to save their current session (including open tabs, filters, and selections), bookmark favorite folders or files for quick access, and manage complex multi-directory workspaces.
 
 *   **Expanded File Format Support:**
-    *   **Ongoing:** Continuously monitor and add support for emerging metadata standards and variations within existing formats (e.g., new fields in ComfyUI workflows, evolving `safetensors` metadata).
-    *   **Research:** Investigate support for other relevant file types in the AI and dataset management space.
+    *   **Commitment:** Continuously monitor and add support for new and emerging metadata standards within the AI art ecosystem.
+    *   **Focus:** This includes new fields in ComfyUI workflows, evolving `safetensors` metadata, and other relevant file types.
 
 ---
 
-### Community & Learning Resources
+### Community & User Experience
 
-*   **Comprehensive Video Tutorials:**
-    *   **Goal:** Create a series of video tutorials.
-    *   **Content:** These will cover everything from initial setup and basic features for new users, to in-depth explorations of advanced functionalities, tips, and tricks for power users.
+*   **Internationalization (i18n) and Localization (l10n):**
+    *   **Goal:** Make the application accessible to a global audience by adding support for multiple languages in the user interface.
 
-*   **Detailed Text & Image-Based Guides:**
-    *   **Goal:** Expand the wiki and potentially create dedicated documentation.
-    *   **Content:** Provide clear, step-by-step written tutorials with screenshots, complementing the video content. This will include troubleshooting guides and a comprehensive FAQ.
+*   **Comprehensive Documentation & Tutorials:**
+    *   **Goal:** Create extensive learning resources for users of all skill levels.
+    *   **Content:** This will include detailed text-based guides with screenshots on the wiki, as well as video tutorials covering everything from basic setup to advanced features.
+
+*   **Enhanced Accessibility (A11y):**
+    *   **Focus:** Improve keyboard navigation, ensure compatibility with screen readers, and provide high-contrast themes to make the tool usable for everyone.
 
 ---
 
-We welcome community feedback and contributions to help shape these future developments! If you have ideas or would like to contribute, please check out our [GitHub repository](https://github.com/Ktiseos-Nyx/Dataset-Tools) and consider opening an issue or discussion.
+Community feedback is crucial for shaping the future of Dataset-Tools. If you have ideas, feature requests, or would like to contribute, please visit our [GitHub repository](https://github.com/Ktiseos-Nyx/Dataset-Tools) and open an issue or join a discussion.
