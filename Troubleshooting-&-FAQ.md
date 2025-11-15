@@ -1,5 +1,3 @@
-## Troubleshooting & FAQ
-
 Having trouble? You're in the right place. This guide covers the most common questions and issues. Please check here for a solution before opening a new issue.
 
 ---
