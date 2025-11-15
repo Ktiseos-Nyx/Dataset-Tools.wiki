@@ -1,59 +1,55 @@
-# Security Policy
+We take the security of Dataset-Tools very seriously. We value the security community and believe that responsible disclosure of security vulnerabilities helps us ensure the safety and privacy of our users.
 
-At Ktiseos Nyx, we are committed to the security of Dataset-Tools. While the application is currently under active development and has not yet reached a stable release, we take security vulnerabilities seriously and aim to address them promptly and transparently. We greatly appreciate the community's assistance in identifying and reporting potential issues.
+## Supported Versions
 
-## Development Status & Supported Versions
+Dataset-Tools is under active development. For security purposes, we only provide updates for the most recent versions of the application.
 
-Dataset-Tools is in an early stage of development. As such, our primary focus for features, bug fixes, and security improvements is the `main` branch, which reflects the latest development state.
+| Version | Supported          |
+| :--- |:--- |
+| **`main` branch** | :white_check_mark: |
+| **`0.70.0` and newer** | :white_check_mark: |
+| **`0.65 and newer `** | :white_check_mark:                |
+| **`< 0.64`** | :x:                |
+| **`< 0.55`** | :x:                |
 
-*   **`main` Branch:** This is the most up-to-date version and the recommended branch for users interested in the latest developments.
-*   **Older Numbered Branches (e.g., `0.51`, `0.55`):** These branches may exist for historical reference or to mark previous development milestones. While we will make reasonable efforts to address *critical* security vulnerabilities if they are identified in these recent older branches, our resources are primarily dedicated to the `main` branch.
-*   **Unsupported Branches:** Branches older than `0.51` (or as otherwise specified by the development team) are considered unsupported and will likely not receive security updates.
-
-**Important:** We strongly advise against using pre-release versions (especially those prior to more stable point releases like `0.55` or a future `1.0`) in production environments or with sensitive data. These early versions are primarily for testing, development feedback, and community evaluation.
+We strongly advise all users to use the latest stable release or the `main` branch to ensure you have the most recent security patches and bug fixes.
 
 ## Reporting a Vulnerability
 
-If you discover a potential security vulnerability in Dataset-Tools, **please report it to us privately** to allow us time to investigate and address the issue before it becomes publicly known. This helps protect all users of the application.
+If you discover a security vulnerability, we greatly appreciate your help in disclosing it to us responsibly. **Please report vulnerabilities privately.** This gives us the opportunity to investigate and resolve the issue before it is publicly disclosed.
 
-**How to Report:**
+**Please do not open a public GitHub issue for a security vulnerability.**
 
-1.  **Preferred Method: GitHub Security Advisories**
-    *   Navigate to the "Security" tab in the [Dataset-Tools GitHub repository](https://github.com/Ktiseos-Nyx/Dataset-Tools).
-    *   Click on "Advisories," then "New draft security advisory."
-    *   This creates a private communication channel between you and the project maintainers to discuss and remediate the vulnerability.
-    *   **Please DO NOT open a regular public GitHub issue for security vulnerabilities.**
+### Preferred Method: GitHub Security Advisories
 
-2.  **Alternative Method (if GitHub Security Advisories are not feasible):**
-    *   **Direct Message on Discord:** Send a direct message (DM) to a project maintainer (e.g., `duskfallcrew` or other designated maintainers) on our official [Dataset-Tools Discord server](https://discord.gg/5t2kYxt7An).
-    *   *Please do not post vulnerability details in public channels on Discord.*
+This is the best way to privately report a vulnerability.
 
-**What to Include in Your Vulnerability Report:**
+1.  Go to the **[Dataset-Tools repository on GitHub](https://github.com/Ktiseos-Nyx/Dataset-Tools)**.
+2.  Click on the **Security** tab.
+3.  Click on **"Report a Vulnerability"** to open a private advisory. This will create a secure, private communication channel between you and the project maintainers.
 
-To help us understand and address the issue effectively, please include the following:
+### Alternative Method: Direct Message
 
-*   **Clear Description:** A detailed explanation of the vulnerability.
-*   **Affected Version(s):** Specify which branch(es) or commit(s) of Dataset-Tools are affected.
-*   **Steps to Reproduce:** Provide precise, step-by-step instructions to reproduce the vulnerability.
-*   **Potential Impact:** Describe the potential consequences if the vulnerability were exploited (e.g., data exposure, denial of service, unauthorized access).
-*   **Proof-of-Concept (PoC):** If possible, provide a safe PoC. This could be code, a sequence of actions, or a configuration that demonstrates the vulnerability. *Ensure any PoC does not cause harm.*
-*   **Suggested Mitigation (Optional):** If you have ideas on how to fix the vulnerability, feel free to include them.
+If you are unable to use GitHub Security Advisories, you can send a direct message (DM) to a project maintainer (e.g., `duskfallcrew`) on our official **[Discord Server](https://discord.gg/5t2kYxt7An)**. *Do not post vulnerability details in public channels.*
 
-**Our Commitment:**
+### What to Include in Your Report
 
-We will make a best effort to:
-*   Acknowledge receipt of your report in a timely manner.
-*   Investigate the reported vulnerability.
-*   Keep you informed of our progress.
-*   Address the vulnerability as quickly as possible, considering the project's independent and volunteer-driven nature and the severity of the issue.
-*   Publicly credit you for your discovery upon fixing the vulnerability, unless you prefer to remain anonymous.
+To help us resolve the issue quickly, please provide a detailed report including:
 
-## Our Security Practices
+*   A clear description of the vulnerability.
+*   The version(s) of the software affected.
+*   Step-by-step instructions to reproduce the issue.
+*   The potential impact of the vulnerability.
+*   A proof-of-concept (if possible).
 
-*   **Dependency Management:** We strive to keep our dependencies up-to-date and are exploring tools (such as GitHub's Dependabot) to help automate the monitoring of dependencies for known vulnerabilities.
-*   **Code Review:** New contributions, especially those impacting core functionality or handling user data, will undergo review.
-*   **Secure Coding Principles:** We aim to follow secure coding best practices relevant to Python and PyQt6 development.
+## Our Commitment
 
-Perfect security is an ongoing process, especially for an evolving project. We are dedicated to continuously improving our security posture and value the community's vigilance and collaboration in this effort.
+When you report a vulnerability, we will make every effort to:
 
-*This security policy is subject to change as the project evolves. Please refer to the latest version in the `main` branch.*
+*   Acknowledge your report in a timely manner.
+*   Keep you updated on our progress.
+*   Work with you to understand and validate the issue.
+*   Address the vulnerability as quickly as possible.
+*   Publicly credit you for your discovery (unless you prefer to remain anonymous).
+
+We are dedicated to continuously improving our security and appreciate the community's collaboration in this effort.
