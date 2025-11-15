@@ -8,14 +8,13 @@ Built with Python and PyQt6, it provides an intuitive interface for viewing embe
 
 **Community-Driven Development:** This project is inspired by [stable-diffusion-prompt-reader](https://github.com/receyuki/stable-diffusion-prompt-reader) and thrives on community contributions. Found a bug? Have a workflow that won't parse? Want to add support for a new tool? **We welcome forks, fixes, and pull requests!** This is a community tool built by the community, for the community.
 
-<hr>
+
 
 
 ---
 
 
 
-<hr>
 
 ## Support Us
 
