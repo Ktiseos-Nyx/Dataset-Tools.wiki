@@ -7,8 +7,9 @@ Dataset-Tools is under active development. For security purposes, we only provid
 | Version | Supported          |
 | :--- |:--- |
 | **`main` branch** | :white_check_mark: |
-| **`0.70.0` and newer** | :white_check_mark: |
-| **`0.65 and newer `** | :white_check_mark:                |
+| **`0.95.0` and newer** | :white_check_mark: |
+| **`0.70.0` and newer** | :x: |
+| **`0.65 `** | :x:                  |
 | **`< 0.64`** | :x:                |
 | **`< 0.55`** | :x:                |
 
@@ -28,9 +29,9 @@ This is the best way to privately report a vulnerability.
 2.  Click on the **Security** tab.
 3.  Click on **"Report a Vulnerability"** to open a private advisory. This will create a secure, private communication channel between you and the project maintainers.
 
-### Alternative Method: Direct Message
+### Alternative Methods
 
-If you are unable to use GitHub Security Advisories, you can send a direct message (DM) to a project maintainer (e.g., `duskfallcrew`) on our official **[Discord Server](https://discord.gg/5t2kYxt7An)**. *Do not post vulnerability details in public channels.*
+If you are unable to use GitHub Security Advisories, we are sorry but we don't accept discord support anymore - as we're trying to keep the certain content out of our public discords. In years past we let AI into many of our spaces, and while some of it's interesting and creative - it became a hub for the dangerous, the dirty and those that had no want to listen to rules or regulations. We check the issues tab as much as possible. You can connect on social media, but it's easier to use the github issues page. We are no longer on Civitai, and will not answer to any DM's on huggingface.
 
 ### What to Include in Your Report
 
