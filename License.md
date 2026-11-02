@@ -21,7 +21,7 @@ The MIT license is compatible with the GPL-3.0, which allows us to include it he
 **MIT License Text (for applicable files):**
 
 ```text
-Copyright (c) 2025 EARTH & DUSK MEDIA, 0FTH3N1GHT, KTISEOS-NYX
+Copyright (c) 2026 EARTH & DUSK MEDIA, 0FTH3N1GHT, KTISEOS-NYX, UNDER RUG SWEPT MISFITS
 // This notice applies to these components as integrated and potentially modified 
 // within the Dataset-Tools project. The original SD Prompt Reader components 
 // also carry their own copyright and MIT license terms.
@@ -43,3 +43,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
