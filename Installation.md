@@ -16,6 +16,7 @@ A standalone .exe lives on the Releases page — no Node.js, no browser, no npm.
 
 Versioning is in sync with the codebase as of the 0.96.x releases.
 
+
 "Windows protected your PC"?
 On first launch Windows will probably throw up a SmartScreen warning. That's not malware — it's because the exe isn't signed with a commercial code-signing certificate, which costs a few hundred dollars a year. Same thing every unsigned open-source desktop app deals with.
 
