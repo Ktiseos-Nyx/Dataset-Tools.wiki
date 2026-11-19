@@ -6,9 +6,10 @@ Dataset-Tools is built on the hard work of many individuals and projects. This p
 
 We are incredibly grateful to our community members who contribute their time and expertise, whether through code, testing, or providing valuable feedback and test images. Thank you!
 
-*   **Joel (Quadmoon)** - For extensive testing and support.
+*   **Quadmoon** - For extensive testing and support.
 *   **Distraida** - For contributions to testing and providing feedback.
 *   **Exdysa** - For past refactoring work and GGUF support.
+*   **NuriDerBurrito** - For consistently keeping us on our toes.
 
 *(This list will grow! We welcome all contributions. See our guide on how to contribute.)*
 
@@ -16,12 +17,12 @@ We are incredibly grateful to our community members who contribute their time an
 
 ### Format Support & Inspiration
 
-We explicitly support metadata formats from, and take inspiration from, the following amazing projects and platforms in the AI art ecosystem. We highly recommend checking them out.
+We explicitly support metadata formats from platforms in these AI art ecosystems. We don't care wether you check them out or not, it's not an advertisement. KNX Is largely no longer involved within the GenAI sphere apart from small AI assisted coding ventures. This tool has been a wonderful project and long term problem to solve, and is not dependent on AI generative media, it's meant to be for both camps.
 
-*   **[Civitai](https://civitai.com/)** - For their metadata standards and invaluable community resources.
-*   **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** - For the powerful and flexible node-based UI that generates complex workflow metadata.
-*   **[Mochi Diffusion](https://mochi-diffusion.com/)** - For their work in the space.
-*   **[Yodayo/Moescape](https://yodayo.com/)** - For their platform and metadata formats.
+*   **[Civitai](https://civitai.com/)** 
+*   **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** 
+*   **[Mochi Diffusion](https://mochi-diffusion.com/)**  
+*   **[Yodayo/Moescape](https://yodayo.com/)**  
 
 ---
 
@@ -40,10 +41,6 @@ The themes included with Dataset-Tools are aesthetic recreations and homages cre
 
 *   All themes are original works and do **not** contain any copyrighted assets, code, or proprietary materials from the original sources.
 *   They are created under the principles of fair use for artistic and educational purposes.
-*   A comprehensive breakdown of each theme's inspiration, trademark notices, and the project's fair use statement can be found in the **[NOTICE.md file](https://github.com/Ktiseos-Nyx/Dataset-Tools/blob/main/NOTICE.md)** in our repository.
+*   A comprehensive breakdown of each theme's inspiration, trademark notices, and the project's fair use statement can be found in the **[NOTICE.md file](https://github.com/Ktiseos-Nyx/Dataset-Tools/blob/main/NOTICE.md)** in our repository. - This was for the old python edition, and will ring true for NextJS because we're not taking any punches! 
 
 ---
-
-### Core Dependencies
-
-This project stands on the shoulders of giants. It would not be possible without the many open-source libraries we depend on. For a complete list and their roles, please see our dedicated **[Dependencies](link-to-your-dependencies-wiki-page)** page.

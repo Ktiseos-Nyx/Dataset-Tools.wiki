@@ -1,4 +1,4 @@
-Dataset-Tools is designed to view files and parse metadata from specific formats common in the AI art workflow. It's important to understand the capabilities and limitations for each file type.
+Dataset-Tools is designed to view files and parse metadata from specific formats common in the AI art workflow. It's important to understand the capabilities and limitations for each file type. Be aware this WIKI was originally written when we were using pyqt6 - not all data matches and we're trying to update.
 
 ---
 
